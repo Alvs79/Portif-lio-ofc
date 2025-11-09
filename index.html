@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Enzo Alves</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+    <header class="bg-gray-300 dark:bg-gray-800 shadow-md transition-colors duration-300">
+        <nav class="max-w-4xl mx-auto flex items-center justify-between p-4 sm:p-6">
+            <ul class="hidden md:flex space-x-6 text-gray-700 dark:text-gray-300 font-semibold">
+                <li><a href="#inicio" class="hover:text-blue-500 transition duration-150">Início</a></li>
+                <li><a href="#sobre" class="hover:text-blue-500 transition duration-150">Sobre Mim</a></li>
+                <li><a href="#habilidades" class="hover:text-blue-500 transition duration-150">Habilidades</a></li>
+                <li><a href="#projetos" class="hover:text-blue-500 transition duration-150">Projetos</a></li>
+                <li><a href="#formacao" class="hover:text-blue-500 transition duration-150">Formação</a></li>
+                <li><a href="#contato" class="hover:text-blue-500 transition duration-150">Contato</a></li>
+            </ul>
+
+            
+            <div class="flex items-center space-x-4 ml-auto">
+                <a href="https://github.com/Alvs79" class="github-link flex items-center space-x-2 text-gray-700 dark:text-gray-300 hover:text-blue-500 transition duration-150 font-bold"
+                   target="_blank" rel="noopener noreferrer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.082-.742.086-.728.086-.728 1.196.084 1.834 1.226 1.834 1.226 1.066 1.833 2.809 1.305 3.492.998.108-.77.417-1.305.761-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.22-.124-.303-.537-1.516.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.003.404 2.292-1.552 3.3-1.23 3.3-1.23.653 1.66.241 2.872.118 3.176.766.839 1.235 1.909 1.235 3.22 0 4.609-2.807 5.624-5.474 5.925.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.801 24 17.309 24 12c0-6.627-5.374-12-12-12z"/>
+                    </svg>
+                    <span class="hidden sm:inline">GitHub</span>
+                </a>
+                <button id="theme-toggle" class="p-2 rounded-full text-sm font-semibold transition-colors duration-300 bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-100">
+                    Modo Escuro
+                </button>
+            </div>
+
+            
+            <button id="menu-button" class="md:hidden p-2 text-gray-700 dark:text-gray-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-200 dark:bg-gray-900 p-4">
+            <ul class="flex flex-col space-y-3 text-gray-700 dark:text-gray-300 font-semibold">
+                <li><a href="#inicio" class="block hover:text-blue-500 transition duration-150">Início</a></li>
+                <li><a href="#sobre" class="block hover:text-blue-500 transition duration-150">Sobre Mim</a></li>
+                <li><a href="#habilidades" class="block hover:text-blue-500 transition duration-150">Habilidades</a></li>
+                <li><a href="#projetos" class="block hover:text-blue-500 transition duration-150">Projetos</a></li>
+                <li><a href="#formacao" class="block hover:text-blue-500 transition duration-150">Formação</a></li>
+                <li><a href="#contato" class="block hover:text-blue-500 transition duration-150">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    
+    <main class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        
+        <section id="inicio" class="pt-10 pb-20 text-center md:text-left card-style no-decoration">
+            <div class="flex flex-col md:flex-row items-center justify-between space-y-8 md:space-y-0">
+                
+                
+                <div class="md:order-2">
+                    
+                    <img src="https://placehold.co/150x150/555555/ffffff?text= " 
+                         alt="Foto de Perfil" 
+                         class="profile-img mx-auto md:mx-0">
+                </div>
+
+                
+                <div class="md:order-1 max-w-lg">
+                    <p class="text-lg text-gray-600 dark:text-gray-400">Oi, eu sou</p>
+                    <h1 class="text-4xl sm:text-5xl font-extrabold mt-1 mb-4 leading-tight">
+                        <strong class="section-title !font-extrabold !text-current">Enzo Alves.</strong> 
+                        
+                        <span id="typing-text" class="block min-h-[1.2em]"></span>
+                    </h1>
+                    <a href="#projetos" class="btn-primary inline-block">Projetos</a>
+                </div>
+            </div>
+            
+            
+            <div class="mt-12 text-center text-3xl text-gray-500 dark:text-gray-400">
+                &#8595; 
+            </div>
+        </section>
+
+        
+        <section id="sobre" class="mt-16">
+            <h2 class="section-title mb-4">//Sobre Mim</h2>
+            
+            <div class="card-style">
+                <p class="mb-4">Olá! Sou um desenvolvedor front-end apaixonado por criar interfaces modernas, responsivas e centradas na experiência do usuário. Tenho experiência com HTML, CSS, JavaScript e frameworks como React, e estou sempre em busca de aprender novas tecnologias e aprimorar minhas habilidades.
+Gosto de transformar ideias em soluções digitais que unem design e funcionalidade. Valorizo código limpo, acessibilidade e performance — e acredito que a atenção aos detalhes faz toda a diferença em um projeto.
+Atualmente, estou focado em construir projetos próprios, contribuir com comunidades de tecnologia e evoluir constantemente como profissional.
+Se você está procurando alguém comprometido, criativo e pronto para encarar desafios no front-end, vamos conversar!</p>
+                
+            </div>
+        </section>
+
+        
+        <section id="habilidades" class="mt-16 text-center">
+            <h2 class="section-title mb-8">//Habilidades</h2>
+            <div class="flex justify-center flex-wrap gap-4">
+                
+                <div class="no-decoration card-style p-6 w-32 flex flex-col items-center justify-center text-sm font-semibold text-gray-700 dark:text-gray-300">
+                     
+                     <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mb-2 text-orange-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20l-2 18-8 3-8-3z"/><path d="M12 7v4m0 4h-4m4 0h4"/></svg>
+                     HTML5
+                </div>
+                
+                <div class="no-decoration card-style p-6 w-32 flex flex-col items-center justify-center text-sm font-semibold text-gray-700 dark:text-gray-300">
+                    
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mb-2 text-blue-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20l-2 18-8 3-8-3z"/><path d="M12 7v4m0 4h4m-8 0h4"/></svg>
+                    CSS3
+                </div>
+                
+                <div class="no-decoration card-style p-6 w-32 flex flex-col items-center justify-center text-sm font-semibold text-gray-700 dark:text-gray-300">
+                    
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10 mb-2 text-yellow-500" viewBox="0 0 24 24" fill="currentColor"><path d="M22 2h-20v20h20v-20zm-8.243 14.773c-.569.213-1.01.407-1.32.584.095-.297.235-.558.42-.782.348-.426 1.055-1.118 1.055-1.118l-.504-.551c-.604.49-1.298 1.016-1.503 1.258-.063.076-.135.155-.224.225-.198.156-.474.331-.806.495-1.025.495-2.091.737-2.618.737-.872 0-1.528-.213-2.043-.635-.536-.431-.828-1.056-.828-1.89 0-.693.308-1.317.925-1.868.536-.481 1.488-.934 2.65-1.353 1.636-.584 2.923-1.144 3.731-1.688.751-.513 1.135-1.139 1.135-1.996 0-.671-.242-1.259-.723-1.748-.475-.48-1.127-.723-1.928-.723-.831 0-1.503.224-2.14.678-.62.435-.913.986-.922 1.341l-1.928-.242c.036-.88.46-1.666 1.259-2.28.802-.614 1.77-.922 2.922-.922 1.196 0 2.298.332 3.238.998.921.644 1.374 1.474 1.374 2.477 0 1.066-.46 1.96-1.383 2.684-1.272 1.002-3.14 1.756-3.872 2.029-.071.026-.144.053-.223.082 1.341.31 2.215.723 2.628 1.236.46.541.683 1.21.683 2.012 0 .806-.297 1.458-.88 1.948-.604.504-1.36.757-2.247.757-.962 0-1.865-.332-2.712-.998l1.789.288z"/></svg>
+                    JavaScript
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="projetos" class="mt-16">
+            <h2 class="section-title mb-8">//Projetos</h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="project-placeholder card-style no-decoration">XXXX</div>
+                <div class="project-placeholder card-style no-decoration">XXXX</div>
+                <div class="project-placeholder card-style no-decoration">XXXX</div>
+                <div class="project-placeholder card-style no-decoration">XXXX</div>
+                <div class="project-placeholder card-style no-decoration">XXXX</div>
+                <div class="project-placeholder card-style no-decoration">XXXX</div>
+            </div>
+        </section>
+
+        
+        <section id="formacao" class="mt-16">
+            <h2 class="section-title mb-8">//Formação</h2>
+            
+            <div class="card-style p-6">
+                <p class="text-xl font-bold mb-1">Cursando - Ensino Médio-Técnico</p>
+                <p class="text-gray-600 dark:text-gray-400">Colégio Cotemig - Unidade Barroca</p>
+                
+                <div class="mt-4 pt-4 border-t border-gray-200 dark:border-gray-600">
+                   
+                   <img src="https://placehold.co/150x50/e0e0e0/555555?text=COTEMIG" 
+                        alt="Logo Cotemig" 
+                        class="mx-auto block rounded-lg">
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contato" class="mt-16">
+            <h2 class="section-title mb-8">//Contato</h2>
+            
+            <div class="card-style p-6 no-decoration">
+                <form id="contact-form" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex-1">
+                            <label for="nome" class="block font-semibold mb-1">Nome:</label>
+                            
+                            <input type="text" id="nome" name="nome" required class="w-full" autocomplete="off">
+                        </div>
+                        <div class="flex-1">
+                            <label for="email" class="block font-semibold mb-1">Email:</label>
+                            
+                            <input type="email" id="email" name="email" required class="w-full" autocomplete="off">
+                        </div>
+                    </div>
+
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex-1">
+                            <label for="telefone" class="block font-semibold mb-1">Telefone:</label>
+                            
+                            <input type="text" id="telefone" name="telefone" required class="w-full" autocomplete="off" placeholder="(00) 00000-0000">
+                        </div>
+                        <div class="flex-1">
+                            <label for="cpf" class="block font-semibold mb-1">CPF:</label>
+                            
+                            <input type="text" id="cpf" name="cpf" required class="w-full" autocomplete="off" placeholder="000.000.000-00">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="mensagem" class="block font-semibold mb-1">Digite sua mensagem:</label>
+                        
+                        <textarea id="mensagem" name="mensagem" required rows="6" class="w-full" autocomplete="off"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary w-full sm:w-auto">Enviar Mensagem</button>
+
+                    
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    
+    <footer class="text-center py-6 mt-12 px-4">
+        <p class="text-sm">Enzo Abreu Aramuni Alves // 2025 | (31) 98765-4321</p>
+    </footer>
+
+    
+    <div id="success-modal-overlay" class="modal-overlay">
+        <div id="success-modal-content" class="modal-content">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12 mx-auto mb-4 text-green-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+            </svg>
+            <h3 class="text-2xl font-bold mb-3">Mensagem Enviada!</h3>
+            <p class="mb-5 text-gray-700 dark:text-gray-400">Obrigado por entrar em contato. Retornarei o mais breve possível. (Esta é uma simulação)</p>
+            <button id="close-modal-button" class="btn-primary px-6 py-2">Fechar</button>
+        </div>
+    </div>
+
+
+    
+    <script>
+        
+        document.addEventListener('DOMContentLoaded', function() {
+
+            /**
+             * @param {HTMLInputElement} input
+             * @param {function} maskFunction
+             */
+            function applyMask(input, maskFunction) {
+                input.addEventListener('input', (event) => {
+                    event.target.value = maskFunction(event.target.value);
+                });
+            }
+
+            
+            function phoneMask(value) {
+                
+                value = value.replace(/\D/g, '');
+                
+                
+                if (value.length > 11) {
+                    value = value.substring(0, 11);
+                }
+
+                if (value.length > 10) {
+                    
+                    value = value.replace(/^(\d{2})(\d{5})(\d{4})$/, '($1) $2-$3');
+                } else if (value.length > 6) {
+                    
+                    value = value.replace(/^(\d{2})(\d{4})(\d{4})$/, '($1) $2-$3');
+                } else if (value.length > 2) {
+                    
+                    value = value.replace(/^(\d{2})(\d+)/, '($1) $2');
+                } else {
+                    
+                    value = value.replace(/^(\d+)/, '($1');
+                }
+                return value;
+            }
+
+            
+            function cpfMask(value) {
+                
+                value = value.replace(/\D/g, '');
+                
+                
+                if (value.length > 11) {
+                    value = value.substring(0, 11);
+                }
+
+                
+                value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                value = value.replace(/(\d{3})(\d)/, '$1.$2');
+                value = value.replace(/(\d{3})(\d{1,2})$/, '$1-$2');
+
+                return value;
+            }
+
+           
+            const inputTelefone = document.getElementById('telefone');
+            const inputCpf = document.getElementById('cpf');
+
+            if (inputTelefone) applyMask(inputTelefone, phoneMask);
+            if (inputCpf) applyMask(inputCpf, cpfMask);
+
+
+            
+            const themeToggle = document.getElementById('theme-toggle');
+            const body = document.documentElement;
+
+            const storedTheme = localStorage.getItem('theme');
+            if (storedTheme === 'dark' || (!storedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                body.classList.add('dark');
+                themeToggle.textContent = 'Modo Claro';
+            } else {
+                themeToggle.textContent = 'Modo Escuro';
+            }
+
+            themeToggle.addEventListener('click', function() {
+                body.classList.toggle('dark');
+                const isDarkMode = body.classList.contains('dark');
+                themeToggle.textContent = isDarkMode ? 'Modo Claro' : 'Modo Escuro';
+                localStorage.setItem('theme', isDarkMode ? 'dark' : 'light');
+            });
+
+            
+            const menuButton = document.getElementById('menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            menuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+
+            
+            const contactForm = document.getElementById('contact-form');
+            const modalOverlay = document.getElementById('success-modal-overlay');
+            const closeModalButton = document.getElementById('close-modal-button');
+
+            
+            function openModal() {
+                modalOverlay.style.display = 'flex';
+                
+                setTimeout(() => modalOverlay.classList.add('show'), 10); 
+            }
+
+           
+            function closeModal() {
+                modalOverlay.classList.remove('show');
+                
+                setTimeout(() => modalOverlay.style.display = 'none', 300);
+            }
+
+            
+            closeModalButton.addEventListener('click', closeModal);
+            modalOverlay.addEventListener('click', (event) => {
+                
+                if (event.target === modalOverlay) {
+                    closeModal();
+                }
+            });
+
+
+            contactForm.addEventListener('submit', function(event) {
+                event.preventDefault();
+
+                
+                openModal();
+
+                
+                contactForm.reset();
+            });
+
+
+            
+            const typingElement = document.getElementById('typing-text');
+            const phrases = ["Desenvolvedor Web Front-end.", "Estudante de Tecnologia.", "Apaixonado por JavaScript."];
+            let phraseIndex = 0;
+            let charIndex = 0;
+            let isDeleting = false;
+            let typingSpeed = 100;
+
+            function typeWriter() {
+                const currentPhrase = phrases[phraseIndex];
+
+                if (isDeleting) {
+                    
+                    typingElement.textContent = currentPhrase.substring(0, charIndex - 1) + '|'; 
+                    charIndex--;
+                    typingSpeed = 50;
+                } else {
+                    
+                    typingElement.textContent = currentPhrase.substring(0, charIndex + 1) + '|';
+                    charIndex++;
+                    typingSpeed = 100;
+                }
+
+                
+                if (!isDeleting && charIndex === currentPhrase.length) {
+                    typingSpeed = 2000; 
+                    isDeleting = true;
+                } 
+                
+                else if (isDeleting && charIndex === 0) {
+                    isDeleting = false;
+                    phraseIndex = (phraseIndex + 1) % phrases.length; 
+                    typingSpeed = 500; 
+                }
+
+                
+                if (typingSpeed === 2000 || typingSpeed === 500) {
+                    typingElement.textContent = typingElement.textContent.replace('|', ' ');
+                }
+
+                setTimeout(typeWriter, typingSpeed);
+            }
+
+            
+            typeWriter();
+
+
+            
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        
+                        observer.unobserve(entry.target); 
+                    }
+                });
+            }, {
+                
+                threshold: 0.1 
+            });
+
+            
+            document.querySelectorAll('.card-style').forEach(card => {
+                observer.observe(card);
+            });
+
+        });
+    </script>
+</body>
+</html>
